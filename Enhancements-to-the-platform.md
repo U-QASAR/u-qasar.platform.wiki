@@ -1,0 +1,14 @@
+# The following list provides some items for desirable changes and improvements to the platform 
+
+* Enhanced inclusion of new adapters
+* Implement a generic interface for the adapter measurements
+* Performance enhancements (e.g. use AJAX whenever it makes sense)
+* Transform services more UI-independent so that the GUI can be replaced by alternative solutions, e.g. for different terminal devices
+* Enhanced failure management (e.g. for the adapters)
+* Implement enhanced reporting functionalities
+* Usability enhancements
+* Simplify the GUI (maybe create a basic and an advanced version)
+* Implement more fine-tuned user rights (now there's basically the administrator and the other users with restricted rights)
+* The Dashboard Widgets could be implemented by using Google Charts instead of Wicked-Charts (an example exists already)
+* Provide enhanced support to the user; more information about software metrics and the platform in general.
+* Use some suitable library for managing computation formulas for Quality Project tree items
