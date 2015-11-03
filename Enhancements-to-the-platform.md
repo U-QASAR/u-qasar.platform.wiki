@@ -12,3 +12,9 @@
 * The Dashboard Widgets could be implemented by using Google Charts instead of Wicked-Charts (an example exists already)
 * Provide enhanced support to the user; more information about software metrics and the platform in general.
 * Use some suitable library for managing computation formulas for Quality Project tree items
+* Ability to define whether an ordinal metric is ascending regarding its quality improvement
+* Enhancements of the formula editor 
+  * Include much more functions (e.g. if statements & actions)
+  * Increase easy-of-use/user-friendliness
+* Ability to perform statistical analyses of data like e.g. regression analysis
+* Introduction of a Decision Support System
