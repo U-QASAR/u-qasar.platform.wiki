@@ -6,7 +6,7 @@
 * Transform services more UI-independent so that the GUI can be replaced by alternative solutions, e.g. for different terminal devices
 * Enhanced failure management (e.g. for the adapters)
 * Implement enhanced reporting functionalities
-* Usability enhancements
+* Usability enhancements, e.g. implement drag & drop / context menu that would enable performing a set of operations with less clicks
 * Simplify the GUI (maybe create a basic and an advanced version)
 * Implement more fine-tuned user rights (now there's basically the administrator and the other users with restricted rights)
 * The Dashboard Widgets could be implemented by using Google Charts instead of Wicked-Charts (an example exists already)
@@ -18,3 +18,5 @@
   * Increase easy-of-use/user-friendliness
 * Ability to perform statistical analyses of data like e.g. regression analysis
 * Introduction of a Decision Support System
+* Improvement of the project management part: currently it is not really possible to control the progress of the project. The platform could include e.g. a Gantt-chart
+* Suggestions of occurring problems should be enhanced 
