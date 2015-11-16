@@ -20,3 +20,4 @@
 * Introduction of a Decision Support System
 * Improvement of the project management part: currently it is not really possible to control the progress of the project. The platform could include e.g. a Gantt-chart
 * Suggestions of occurring problems should be enhanced 
+* Porting the whole platform to work under Java 8 (and newer), Wildfly application server and Apache Wicket 7 etc.
