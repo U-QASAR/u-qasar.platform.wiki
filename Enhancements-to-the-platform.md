@@ -21,3 +21,4 @@
 * Improvement of the project management part: currently it is not really possible to control the progress of the project. The platform could include e.g. a Gantt-chart
 * Suggestions of occurring problems should be enhanced 
 * Porting the whole platform to work under Java 8 (and newer), Wildfly application server and Apache Wicket 7 etc.
+* Instead of converting measurement data to Java objects and persisting those to the DB, it could be investigated whether it would be feasible to store the data as JSON (e.g. to CouchDB or MongoDB). 
